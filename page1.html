@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>saraswati college</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo-section">
+        <img src="logo.PNG" alt="Saraswati College Logo">
+        <h2>
+         SARASWATI COLLEGE 
+         </h2>
+    </div>
+
+    <div class="header-buttons">
+        <a href="#">Enroll Online</a>
+        <a href="#footer">Contact Us</a>
+    </div>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="page1.html">Alumni</a>
+    <a href="page2.html">Global Campuses</a>
+    <a href="page3.html">News</a>
+    <a href="page4.html">Facilities</a>
+    <a href="page5.html">Recruiters</a>
+    <a href="style.css">style</a>
+    <a href="script.js">script</a>
+
+    </a>
+    <a href="#">Admissions</a>
+    <a href="#">Academics</a>
+    <a href="#">Research</a>
+    <a href="#">Gallery</a>
+</nav>
+
+<section class="slider">
+    <div class="quote">"</div>
+   
+</section>
+
+<footer id="footer">
+    <h3>Contact saraswati College</h3>
+    <p>Email: enquery@saraswaticollege.edu.in</p>
+    <p>Phone: +91 9876543210</p>
+    <p>Address: Gaulkhed Road, <br> Shegaon Dist:- Buldhana, <br> State:-Maharashtra (INDIA)  <br> Pin:444 203</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+<link rel="stylesheet" href="page2.html">
+<link rel="stylesheet" href="page3.html">
+<link rel="stylesheet" href="page4.html">   
+<link rel="stylesheet" href="page5.html">
+
+
+<!-- page 1 css code start -->
+
+<style>
+    body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 40px;
+    align-items: center;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+}
+
+.logo-section img {
+    width: 60px;
+    margin-right: 10px;
+}
+
+.header-buttons a {
+    margin-left: 20px;
+    padding: 8px 15px;
+    background: navy;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Navbar */
+nav {
+    background: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* Slider */
+.slider {
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    animation: slide 15s infinite;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+@keyframes slide {
+    0% { background-image: url('https://images.unsplash.com/photo-1580587771525-78b9dba3b914'); }
+    33% { background-image: url('https://images.unsplash.com/photo-1523240795612-9a054b0db644'); }
+    66% { background-image: url('https://images.unsplash.com/photo-1509062522246-3755977927d7'); }
+}
+
+/* Blinking Quote */
+.quote {
+    font-size: 30px;
+    animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+.view360 {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: yellow;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    background: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Page Styling */
+.page-title {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.four-sections {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin: 40px;
+}
+
+.four-sections div {
+    background: lightblue;
+    padding: 40px;
+    margin: 10px;
+    text-align: center;
+}
+
+.facilities {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    margin: 40px;
+}
+
+.facilities div {
+    background: lightgreen;
+    padding: 40px;
+    margin: 10px;
+}
+
+.news {
+    margin: 40px;
+    font-size: 20px;
+}
+
+.company-slider {
+    height: 300px;
+    background-size: cover;
+    animation: slide 10s infinite;
+}
+
+.logos {
+    text-align: center;
+    margin: 40px;
+}
+
+.logos img {
+    width: 120px;
+    margin: 20px;
+}
+</style>
+
+<!-- page 1 css code end   -->
+
+
+<!-- page 1 javascript code start   -->
+<script>
+    document.querySelector(".view360").onclick = function() {
+    alert("360° Virtual Tour Coming Soon!");
+}
+</script>
+<!-- page 1 javascript code end   -->
+
+<!-- page 2 code  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Alumni & Global</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="page-title">Our Alumni & Global Campuses</h1>
+
+<section class="info-section">
+<h2>Our Alumni</h2>
+<p>Our alumni are placed in top MNCs worldwide.</p>
+
+<h2>Global Campuses</h2>
+<p>Campuses in USA, UK, Canada & Australia.</p>
+</section>
+
+<div class="four-sections">
+<div>Admission Open</div>
+<div>AWS Academy Training</div>
+<div>Training & Placement</div>
+<div>Student Pocketbook</div>
+</div>
+
+</body>
+</html>
+
+<!-- page 3 code  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>News & Updates</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="page-title">Latest News & Updates</h1>
+
+<ul class="news">
+<li>Admissions 2026 Now Open</li>
+<li>International Conference on AI</li>
+<li>Hackathon 2026 Registration Started</li>
+<li>Campus Placement Drive</li>
+</ul>
+
+</body>
+</html>
+
+<!-- page 4 code  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Facilities</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="page-title">Our Facilities</h1>
+
+<div class="facilities">
+<div>PBL Lab</div>
+<div>AR / VR Lab</div>
+<div>Robotics Lab</div>
+<div>IT Infrastructure</div>
+</div>
+
+</body>
+</html>
+
+<!-- page 5 code  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Recruiters</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="page-title">Our Recruiters & Collaborators</h1>
+
+<section class="company-slider"></section>
+
+<div class="logos">
+<img src="https://logo.clearbit.com/google.com">
+<img src="https://logo.clearbit.com/microsoft.com">
+<img src="https://logo.clearbit.com/amazon.com">
+<img src="https://logo.clearbit.com/tcs.com">
+</div>
+
+</body>
+</html>
+
